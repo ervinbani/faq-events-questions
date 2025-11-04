@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Latest compiled and minified CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css"
+      integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+      crossorigin="anonymous"
+    />
+
+    <!-- Optional theme -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap-theme.min.css"
+      integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp"
+      crossorigin="anonymous"
+    />
+
+    <!-- Latest compiled and minified JavaScript -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/js/bootstrap.min.js"
+      integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="faq-container">
+      <h2 class="text-center" style="margin: 20px 0">FAQ Section</h2>
+      <div class="list-group">
+        <div class="faq-item">
+          <div class="question list-group-item list-group-item-action">
+            What is JavaScript? <span class="toggle-button badge">+</span>
+          </div>
+          <div class="answer panel panel-default showAnswer">
+            <div class="panel-body">
+              JavaScript is a programming language for the web.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="question list-group-item list-group-item-action">
+            What is the DOM? <span class="toggle-button badge">+</span>
+          </div>
+          <div class="answer panel panel-default showAnswer">
+            <div class="panel-body">The DOM is the Document Object Model.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="question list-group-item list-group-item-action">
+            What is event delegation? <span class="toggle-button badge">+</span>
+          </div>
+          <div class="answer panel panel-default showAnswer">
+            <div class="panel-body">
+              Event delegation is a technique for handling events efficiently.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin: 20px 0">
+      <button id="reset-button" class="btn btn-primary">Reset All</button>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>
